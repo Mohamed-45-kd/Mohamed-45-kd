@@ -12,7 +12,7 @@
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Education-Pharo%20Sheikh%20Secondary%20School-4c1d95?style=flat-square&logo=bookstack&logoColor=white"/>
+<img src="https://img.shields.io/badge/Education-University%20Student-4c1d95?style=flat-square&logo=bookstack&logoColor=white"/>
 <img src="https://img.shields.io/badge/Learning-Self--Directed%20Software%20Engineering-6d28d9?style=flat-square&logo=codecademy&logoColor=white"/>
 <img src="https://img.shields.io/badge/ICT%20Club-Innovation%20Recognition-7c3aed?style=flat-square&logo=starship&logoColor=white"/>
 <img src="https://img.shields.io/badge/Location-Somaliland-312e81?style=flat-square&logo=googlemaps&logoColor=white"/>
@@ -317,7 +317,7 @@ Front-end and full-stack builds: turning designs into interfaces that hold up on
 
 <br/>
 
-**Member, ICT Club** · Pharo Sheikh Secondary School
+**Member, ICT Club**
 
 Where the technology journey started. Contributed to the club's projects; the team was recognised for innovation.
 
@@ -338,7 +338,7 @@ Where the technology journey started. Contributed to the club's projects; the te
 | BusWhere | Realtime bus-tracking pilot in Hargeisa |
 | 9 Live Deployments | Products running in production, from EdTech to community tools |
 | Saxe — AI Exam Marker | Marks handwritten exams for a whole class, with feedback for every lost mark |
-| Innovation Recognition | ICT Club team recognised for innovation at Pharo Sheikh Secondary School |
+| Innovation Recognition | ICT Club team recognised for innovation for its technology projects |
 | Robotics & Gesture Control | Robot controlled by hand- and eye-gesture input, built at the ICT Club |
 
 </div>
@@ -349,7 +349,7 @@ Where the technology journey started. Contributed to the club's projects; the te
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/Secondary%20Education-Pharo%20Sheikh%20Secondary%20School-4c1d95?style=for-the-badge&logo=bookstack&logoColor=white"/>
+<img src="https://img.shields.io/badge/Education-University%20Student-4c1d95?style=for-the-badge&logo=bookstack&logoColor=white"/>
 <img src="https://img.shields.io/badge/Software%20Engineering-Self--Directed%20%C2%B7%20Ongoing-6d28d9?style=for-the-badge&logo=codecademy&logoColor=white"/>
 
 </div>
