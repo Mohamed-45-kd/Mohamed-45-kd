@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Mohamed"/>
+<img src="assets/banner-header.svg" width="100%" alt="Mohamed"/>
 
 <img src="assets/profile.png" width="200" alt="Mohamed"/>
 
