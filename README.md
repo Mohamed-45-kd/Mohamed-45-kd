@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:4c1d95,100:7c3aed&height=220&section=header&text=Mohamed&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20%26%20AI%20Product%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<img src="assets/header.svg" width="100%" alt="Mohamed"/>
 
 <img src="assets/profile.png" width="200" alt="Mohamed"/>
 
 <br/>
 
 <a href="https://github.com/Mohamed-45-kd">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Full+Stack+Engineer+%7C+Next.js+%E2%80%A2+TypeScript+%E2%80%A2+Python;Building+AI-Powered+EdTech+for+Somaliland;Shipping+Production+Systems+on+Vercel;Product+Engineering+Mindset" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Full+Stack+Engineer+%7C+Next.js+%E2%80%A2+Flutter+%E2%80%A2+Python;Building+Software+for+Somaliland;EdTech+%E2%80%A2+Transport+%E2%80%A2+Community;Real+Problems.+Real+Users.+Shipped." alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -32,14 +32,30 @@
 
 ## About
 
-I am a full stack engineer focused on building production web platforms for education and commerce in Somaliland. My work spans the whole product lifecycle — from data modelling and API design to responsive, app-style interfaces deployed on Vercel.
+I am a full stack engineer from Somaliland who builds software for problems I see around me — students who can't find past exam papers, commuters in Hargeisa who don't know when the next bus is coming, schools still running on paper. I take products from idea to live deployment, in English and Somali, designed for low-end phones and slow mobile data.
 
 - **Software Engineering** — TypeScript-first codebases, typed APIs, clean component architecture, and phase-by-phase delivery with review gates.
 - **AI / ML** — LLM-assisted exam marking and feedback pipelines that turn student answers into structured, actionable scoring.
-- **Full Stack** — Next.js, React, Node.js, Flask, PostgreSQL / Supabase, and serverless deployment.
+- **Full Stack & Mobile** — Next.js, React, Flutter, Node.js, Flask, PostgreSQL / Supabase / Prisma, realtime data and serverless deployment.
 - **Product Engineering** — I build for real users: schools, students, volunteers and local merchants, with mobile-first UX and localisation in Somali.
 
-**Open To:** Full stack and AI engineering roles · EdTech collaborations · Freelance product builds · Open source contributions
+**Open To:** Hackathons and innovation programs · Full stack and AI engineering roles · EdTech and social-impact collaborations · Open source contributions
+
+---
+
+## Building for Somaliland
+
+<div align="center">
+
+| Problem | What I built | Status |
+|:--|:--|:--:|
+| National exam past papers circulate as blurry WhatsApp photos, with no way to practise | **ImtixaanHub** — past papers, instant-marked practice and timed mock exams in English & Somali | ![](https://img.shields.io/badge/-Live-7c3aed?style=flat-square) |
+| Hargeisa commuters wait at stops with no idea where the bus is | **BusWhere** — live bus tracking with ETAs; drivers see how many riders are waiting | ![](https://img.shields.io/badge/-Pilot-6d28d9?style=flat-square) |
+| Teachers spend hours marking and students get little feedback | **AI Exam Marking** — automated scoring with per-answer explanations | ![](https://img.shields.io/badge/-Live-7c3aed?style=flat-square) |
+| Schools run admin, timetables and bells by hand | **Kaabe School System** and **Smart School Bell** | ![](https://img.shields.io/badge/-Live-7c3aed?style=flat-square) |
+| Community events struggle to organise volunteers | **Burco Volunteers** — one place to register and coordinate | ![](https://img.shields.io/badge/-Live-7c3aed?style=flat-square) |
+
+</div>
 
 ---
 
@@ -49,15 +65,15 @@ I am a full stack engineer focused on building production web platforms for educ
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=ts,js,python,html,css&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=ts,js,dart,python,html,css&theme=dark"/>
 
 **Frontend**
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=nextjs,react,flutter,tailwind&theme=dark"/>
 
 **Backend & Databases**
 
-<img src="https://skillicons.dev/icons?i=nodejs,flask,postgres,supabase&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=nodejs,flask,postgres,supabase,prisma&theme=dark"/>
 
 **Cloud, DevOps & Tooling**
 
@@ -79,6 +95,46 @@ I am a full stack engineer focused on building production web platforms for educ
 ---
 
 ## Featured Projects
+
+<details open>
+<summary><b>ImtixaanHub</b> — exam preparation for Somaliland students</summary>
+
+<br/>
+
+An exam-prep platform for Form 4 and Grade 8 students preparing for the Somaliland national examinations: past papers, notes, practice questions with instant marking, and timed mock exams, in English and Somali.
+
+| | |
+|:--|:--|
+| **Stack** | TypeScript · Next.js · Prisma · PostgreSQL |
+| **Scale** | National past papers by level, subject, year and paper, with full-text search |
+| **Performance** | Built for low-end phones and slow, expensive mobile data |
+| **Security** | Server-side marking — answers never reach the browser before the student answers; verified accounts |
+| **Impact** | Replaces blurry WhatsApp photos with clean papers, practice and real exam conditions |
+| **Repository** | [Mohamed-45-kd/ImtixaanHub-showcase](https://github.com/Mohamed-45-kd/ImtixaanHub-showcase) · [Live](https://www.imtixaanhub.com) |
+
+Students browse papers, practise in sessions of 10 marked questions with explanations, and sit timed mock exams that auto-submit when time runs out. A full admin panel lets the content team manage papers and questions. Source is private; the showcase repo documents the product.
+
+</details>
+
+<details>
+<summary><b>BusWhere</b> — live city-bus tracking for Hargeisa</summary>
+
+<br/>
+
+*Ogow halka uu basku joogo.* Riders see buses heading to their village with ETAs and tap **Waan sugayaa** ("I'm waiting"); drivers see how many people are waiting at each stop.
+
+| | |
+|:--|:--|
+| **Stack** | Flutter · Dart · Supabase (Postgres + Realtime) · Vercel |
+| **Scale** | Rider, driver and admin apps; pilot in the 26 Juun district |
+| **Performance** | Realtime location updates, installable as a PWA — no app store needed |
+| **Security** | Database security rules and tested server functions in Supabase |
+| **Impact** | Less time waiting at stops; drivers can plan around real demand |
+| **Repository** | [Mohamed-45-kd/buswhere](https://github.com/Mohamed-45-kd/buswhere) · [Live](https://buswhere-five.vercel.app) |
+
+One Flutter codebase serves riders, drivers and administrators, backed by a Supabase schema with realtime subscriptions and a documented pilot launch plan.
+
+</details>
 
 <details>
 <summary><b>AI Exam Marking</b> — AI that marks exams and explains every score</summary>
@@ -180,26 +236,6 @@ Collects volunteer details in one place so organisers can coordinate teams quick
 
 </details>
 
-<details>
-<summary><b>TechHub Solutions</b> — company website</summary>
-
-<br/>
-
-A modern business website for a technology services company.
-
-| | |
-|:--|:--|
-| **Stack** | TypeScript · Next.js · Vercel |
-| **Scale** | Multi-page marketing site |
-| **Performance** | Optimised assets and server rendering |
-| **Security** | Hardened deployment on Vercel |
-| **Impact** | Professional online presence for the business |
-| **Repository** | [Mohamed-45-kd/techhubsolutions](https://github.com/Mohamed-45-kd/techhubsolutions) · [Live](https://techhubsolutions.vercel.app) |
-
-Presents services, portfolio and contact flows in a clean, responsive layout.
-
-</details>
-
 ---
 
 ## Experience
@@ -207,14 +243,16 @@ Presents services, portfolio and contact flows in a clean, responsive layout.
 **Full Stack Engineer** · Independent / Freelance
 <br/>*2025 – Present*
 
-Designing, building and deploying web platforms for schools, community organisations and local businesses in Somaliland — from first requirements through to production on Vercel.
+Designing, building and deploying web and mobile products for students, schools, commuters, community organisations and local businesses in Somaliland — from first requirements through to production.
 
+- Built and launched ImtixaanHub, a bilingual exam-prep platform for national exam candidates
+- Built BusWhere, a realtime Flutter + Supabase bus-tracking app piloting in Hargeisa
 - Built school management, exam-marking and registration systems used by students, teachers and administrators
 - Delivered e-commerce and company websites with mobile-first, app-style interfaces
 - Integrated LLM-based assessment and feedback into education products
 - Shipped Python/Flask automation such as a scheduled smart school bell system
 
-<img src="https://img.shields.io/badge/Next.js-1e1b4b?style=flat-square"/> <img src="https://img.shields.io/badge/TypeScript-312e81?style=flat-square"/> <img src="https://img.shields.io/badge/Python-4c1d95?style=flat-square"/> <img src="https://img.shields.io/badge/Flask-6d28d9?style=flat-square"/> <img src="https://img.shields.io/badge/LLM%20Integration-7c3aed?style=flat-square"/>
+<img src="https://img.shields.io/badge/Next.js-1e1b4b?style=flat-square"/> <img src="https://img.shields.io/badge/TypeScript-312e81?style=flat-square"/> <img src="https://img.shields.io/badge/Python-4c1d95?style=flat-square"/> <img src="https://img.shields.io/badge/Flask-6d28d9?style=flat-square"/> <img src="https://img.shields.io/badge/Flutter-4f46e5?style=flat-square"/> <img src="https://img.shields.io/badge/Supabase-312e81?style=flat-square"/> <img src="https://img.shields.io/badge/LLM%20Integration-7c3aed?style=flat-square"/>
 
 ---
 
@@ -224,8 +262,9 @@ Designing, building and deploying web platforms for schools, community organisat
 
 | Recognition | Details |
 |:--|:--|
-| 11 Public Repositories | Production systems built and maintained in the open |
-| 8 Live Deployments | Platforms running in production on Vercel |
+| ImtixaanHub | Live bilingual exam-prep platform at [imtixaanhub.com](https://www.imtixaanhub.com) |
+| BusWhere | Realtime bus-tracking pilot in Hargeisa |
+| 9 Live Deployments | Products running in production, from EdTech to community tools |
 | AI Exam Marking | Automated grading with per-answer student feedback |
 
 </div>
@@ -283,17 +322,18 @@ Designing, building and deploying web platforms for schools, community organisat
 
 ```yaml
 learning:
-  - Advanced Next.js architecture and server components
+  - Flutter and realtime mobile systems
   - LLM evaluation and structured outputs
 building:
-  - AI-assisted exam marking and feedback
-  - EdTech platforms for Somaliland students and teachers
+  - ImtixaanHub — more subjects, papers and Somali content
+  - BusWhere — growing the Hargeisa pilot
 exploring:
-  - Cloud infrastructure on AWS
-  - Scalable multi-tenant school systems
+  - Tech for agriculture, water and food security
+  - Offline-first apps for low-connectivity areas
 open_to:
-  - Full stack and AI engineering roles
-  - EdTech collaborations and freelance builds
+  - Hackathons and innovation programs
+  - Full stack, mobile and AI engineering roles
+  - Social-impact collaborations
 ```
 
 ---
@@ -313,6 +353,6 @@ open_to:
 
 *Building software that solves real problems for real people.*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4c1d95,100:1e1b4b&height=120&section=footer" width="100%"/>
+<img src="assets/footer.svg" width="100%"/>
 
 </div>
