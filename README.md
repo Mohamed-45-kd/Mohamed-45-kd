@@ -7,17 +7,21 @@
 <br/>
 
 <a href="https://github.com/Mohamed-45-kd">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Full+Stack+Engineer+%7C+Next.js+%E2%80%A2+Flutter+%E2%80%A2+Python;Building+Software+for+Somaliland;EdTech+%E2%80%A2+Transport+%E2%80%A2+Community;Real+Problems.+Real+Users.+Shipped." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Software+%26+Web+Developer+%7C+Next.js+%E2%80%A2+Flutter+%E2%80%A2+Python;My+mission+is+to+digitalize+our+country;EdTech+%E2%80%A2+Transport+%E2%80%A2+Management+Systems;Real+Problems.+Real+Users.+Shipped." alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/Focus-Software%20Engineering%20%26%20AI-6d28d9?style=flat-square&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Education-Pharo%20Sheikh%20Secondary%20School-4c1d95?style=flat-square&logo=bookstack&logoColor=white"/>
+<img src="https://img.shields.io/badge/Learning-Self--Directed%20Software%20Engineering-6d28d9?style=flat-square&logo=codecademy&logoColor=white"/>
+<img src="https://img.shields.io/badge/ICT%20Club-Innovation%20Recognition-7c3aed?style=flat-square&logo=starship&logoColor=white"/>
 <img src="https://img.shields.io/badge/Location-Somaliland-312e81?style=flat-square&logo=googlemaps&logoColor=white"/>
 
 <br/><br/>
 
 <a href="https://myportofolia-dcsu.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/moh-weli-jama-1b174433b/"><img src="https://img.shields.io/badge/LinkedIn-4f46e5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="mailto:mohwelijama@gmail.com"><img src="https://img.shields.io/badge/Email-6d28d9?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://github.com/Mohamed-45-kd"><img src="https://img.shields.io/badge/GitHub-1e1b4b?style=for-the-badge&logo=github&logoColor=white"/></a>
 
 <br/><br/>
@@ -32,10 +36,12 @@
 
 ## About
 
-I am a full stack engineer from Somaliland who builds software for problems I see around me — students who can't find past exam papers, commuters in Hargeisa who don't know when the next bus is coming, schools still running on paper. I take products from idea to live deployment, in English and Somali, designed for low-end phones and slow mobile data.
+> **My mission is to digitalize our country.**
+
+I am **Mohamed Weli Jama** (Mohaan), a software and web developer from Somaliland who builds software for problems I see around me — students who can't find past exam papers, commuters in Hargeisa who don't know when the next bus is coming, schools still running on paper. I take products from idea to live deployment, in English and Somali, designed for low-end phones and slow mobile data.
 
 - **Software Engineering** — TypeScript-first codebases, typed APIs, clean component architecture, and phase-by-phase delivery with review gates.
-- **AI / ML** — LLM-assisted exam marking and feedback pipelines that turn student answers into structured, actionable scoring.
+- **AI / ML** — Saxe, an AI agent that reads handwritten exam papers, marks them against the teacher's own scheme and explains every lost mark.
 - **Full Stack & Mobile** — Next.js, React, Flutter, Node.js, Flask, PostgreSQL / Supabase / Prisma, realtime data and serverless deployment.
 - **Product Engineering** — I build for real users: schools, students, volunteers and local merchants, with mobile-first UX and localisation in Somali.
 
@@ -51,7 +57,7 @@ I am a full stack engineer from Somaliland who builds software for problems I se
 |:--|:--|:--:|
 | National exam past papers circulate as blurry WhatsApp photos, with no way to practise | **ImtixaanHub** — past papers, instant-marked practice and timed mock exams in English & Somali | ![](https://img.shields.io/badge/-Live-7c3aed?style=flat-square) |
 | Hargeisa commuters wait at stops with no idea where the bus is | **BusWhere** — live bus tracking with ETAs; drivers see how many riders are waiting | ![](https://img.shields.io/badge/-Pilot-6d28d9?style=flat-square) |
-| Teachers spend hours marking and students get little feedback | **AI Exam Marking** — automated scoring with per-answer explanations | ![](https://img.shields.io/badge/-Live-7c3aed?style=flat-square) |
+| Teachers spend their evenings marking handwritten papers, and students get little feedback | **Saxe** — AI that reads handwritten exams, marks them and explains every lost mark | ![](https://img.shields.io/badge/-Live-7c3aed?style=flat-square) |
 | Schools run admin, timetables and bells by hand | **Kaabe School System** and **Smart School Bell** | ![](https://img.shields.io/badge/-Live-7c3aed?style=flat-square) |
 | Community events struggle to organise volunteers | **Burco Volunteers** — one place to register and coordinate | ![](https://img.shields.io/badge/-Live-7c3aed?style=flat-square) |
 
@@ -65,7 +71,7 @@ I am a full stack engineer from Somaliland who builds software for problems I se
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=ts,js,dart,python,html,css&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=ts,js,dart,python,c,cpp,html,css&theme=dark"/>
 
 **Frontend**
 
@@ -77,7 +83,11 @@ I am a full stack engineer from Somaliland who builds software for problems I se
 
 **Cloud, DevOps & Tooling**
 
-<img src="https://skillicons.dev/icons?i=vercel,aws,docker,git,github,vscode,figma&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=vercel,git,github,vscode,figma&theme=dark"/>
+
+**Design & Media**
+
+<img src="https://skillicons.dev/icons?i=ps,ai,pr&theme=dark"/>
 
 </div>
 
@@ -87,9 +97,12 @@ I am a full stack engineer from Somaliland who builds software for problems I se
 
 | Domain | Proficiency | Details |
 |:--|:--:|:--|
-| LLM Integration | ![](https://img.shields.io/badge/-Advanced-7c3aed?style=flat-square) | Prompt design, structured outputs, and grading pipelines for exam marking |
+| Vision & Handwriting | ![](https://img.shields.io/badge/-Advanced-7c3aed?style=flat-square) | Gemini reads photographed handwritten answer sheets and flags illegible answers instead of guessing |
+| LLM Integration | ![](https://img.shields.io/badge/-Advanced-7c3aed?style=flat-square) | Prompt design, structured outputs, partial credit and AI-generated marking schemes |
 | Automated Assessment | ![](https://img.shields.io/badge/-Advanced-7c3aed?style=flat-square) | Rubric-based scoring, per-question feedback, and student-facing explanations |
-| AI Product Design | ![](https://img.shields.io/badge/-Intermediate-6d28d9?style=flat-square) | Human-in-the-loop review, teacher overrides, and trust-focused UX |
+| AI Product Design | ![](https://img.shields.io/badge/-Intermediate-6d28d9?style=flat-square) | Confidence flags, teacher review and override — AI suggests, the teacher decides |
+| Automation | ![](https://img.shields.io/badge/-Intermediate-6d28d9?style=flat-square) | n8n workflows: approved results go to a class register; parent messages sent only after teacher approval |
+| Computer Vision | ![](https://img.shields.io/badge/-Foundational-4c1d95?style=flat-square) | Hand- and eye-gesture control experiments for a school robotics project |
 | Data Handling | ![](https://img.shields.io/badge/-Intermediate-6d28d9?style=flat-square) | Python data processing, validation, and storage of evaluation results |
 
 ---
@@ -137,22 +150,22 @@ One Flutter codebase serves riders, drivers and administrators, backed by a Supa
 </details>
 
 <details>
-<summary><b>AI Exam Marking</b> — AI that marks exams and explains every score</summary>
+<summary><b>Saxe</b> — AI marking agent for handwritten exams</summary>
 
 <br/>
 
-An AI-assisted marking platform that grades student exams, generates feedback per answer, and lets students see exactly where they lost marks.
+*Saxe* means "correct" in Somali. A teacher photographs a student's handwritten answer sheet; Saxe reads the handwriting, marks every answer against the teacher's own marking scheme, gives partial credit and writes a short explanation for every lost mark. The teacher reviews and approves every result.
 
 | | |
 |:--|:--|
-| **Stack** | TypeScript · Next.js · LLM API · Vercel |
-| **Scale** | Built for full class and school-wide exam batches |
-| **Performance** | Serverless deployment with fast, edge-delivered UI |
-| **Security** | Server-side model calls, no API keys exposed to the client |
-| **Impact** | Cuts teacher marking time and gives students instant, specific feedback |
-| **Repository** | [Mohamed-45-kd/AI-Marking-Exam](https://github.com/Mohamed-45-kd/AI-Marking-Exam) · [Live](https://ai-marking-exam.vercel.app) |
+| **Stack** | React 19 · TypeScript · Vite · Node.js + Express · Gemini · n8n |
+| **Scale** | Marks a whole class in one batch — two papers at a time, student names read from the sheet |
+| **Performance** | Finished papers go straight to review while the rest are still being marked |
+| **Security** | Teacher approval gates every mark and every parent message; illegible answers are flagged, never guessed |
+| **Impact** | Gives teachers their evenings back and gives students the *why*, not just a tick or a cross |
+| **Repository** | [Mohamed-45-kd/AI-Marking-Exam](https://github.com/Mohamed-45-kd/AI-Marking-Exam) · [Live demo](https://ai-marking-exam.onrender.com) · [Video](https://www.youtube.com/watch?v=cTu5MD6qZR8) |
 
-The system takes an answer, evaluates it against the expected response, returns a score with reasoning, and surfaces improvement guidance — designed so teachers stay in control of the final mark.
+Built from a problem I face as a teacher in Somaliland: students write on paper, and existing auto-graders only handle typed online exams. Class Insights shows which questions most of the class got wrong, and feedback can be read aloud to students.
 
 </details>
 
@@ -236,6 +249,42 @@ Collects volunteer details in one place so organisers can coordinate teams quick
 
 </details>
 
+<details>
+<summary><b>Warsan Web</b> — trilingual online book ordering</summary>
+
+<br/>
+
+An online book ordering system with full support for three languages, so readers can order in the language they actually read in.
+
+| | |
+|:--|:--|
+| **Stack** | Next.js · TypeScript · PostgreSQL · Tailwind CSS |
+| **Scale** | Full catalogue and ordering flow in three languages |
+| **Performance** | Server-rendered pages for fast loads on mobile data |
+| **Security** | Server-side order handling with validated input |
+| **Impact** | Moves a bookshop's WhatsApp order book onto a proper ordering system |
+| **Repository** | Private · [Case study](https://myportofolia-dcsu.vercel.app/projects/warsan-web) |
+
+</details>
+
+<details>
+<summary><b>Macallin Diyaarshe</b> — connecting schools with teachers</summary>
+
+<br/>
+
+A platform that connects teachers with teaching opportunities and lets schools and principals request a teacher directly. *In progress.*
+
+| | |
+|:--|:--|
+| **Stack** | Next.js · TypeScript · PostgreSQL · Prisma |
+| **Scale** | Teacher profiles, school requests and matching |
+| **Performance** | Built mobile-first for teachers on phones |
+| **Security** | Role-based access for teachers, schools and administrators |
+| **Impact** | Replaces word-of-mouth hiring with a direct, trackable request process |
+| **Repository** | Private · [Case study](https://myportofolia-dcsu.vercel.app/projects/macallin-diyaarshe) |
+
+</details>
+
 ---
 
 ## Experience
@@ -254,6 +303,29 @@ Designing, building and deploying web and mobile products for students, schools,
 
 <img src="https://img.shields.io/badge/Next.js-1e1b4b?style=flat-square"/> <img src="https://img.shields.io/badge/TypeScript-312e81?style=flat-square"/> <img src="https://img.shields.io/badge/Python-4c1d95?style=flat-square"/> <img src="https://img.shields.io/badge/Flask-6d28d9?style=flat-square"/> <img src="https://img.shields.io/badge/Flutter-4f46e5?style=flat-square"/> <img src="https://img.shields.io/badge/Supabase-312e81?style=flat-square"/> <img src="https://img.shields.io/badge/LLM%20Integration-7c3aed?style=flat-square"/>
 
+<br/>
+
+**Web Developer** · Project Work
+<br/>*2024 – 2025*
+
+Front-end and full-stack builds: turning designs into interfaces that hold up on slow connections and low-end devices, and connecting them to real data.
+
+- Built registration, volunteer and ordering systems for local organisations and businesses
+- Designed database schemas and wired interfaces to live data
+
+<img src="https://img.shields.io/badge/React-1e1b4b?style=flat-square"/> <img src="https://img.shields.io/badge/JavaScript-312e81?style=flat-square"/> <img src="https://img.shields.io/badge/SQL-4c1d95?style=flat-square"/>
+
+<br/>
+
+**Member, ICT Club** · Pharo Sheikh Secondary School
+
+Where the technology journey started. Contributed to the club's projects; the team was recognised for innovation.
+
+- Built a small robot and experimented with hand- and eye-gesture control
+- Automated the school's period bell to follow the timetable — the Smart School Bell
+
+<img src="https://img.shields.io/badge/Robotics-1e1b4b?style=flat-square"/> <img src="https://img.shields.io/badge/Microcontrollers-312e81?style=flat-square"/> <img src="https://img.shields.io/badge/Computer%20Vision-4c1d95?style=flat-square"/>
+
 ---
 
 ## Achievements
@@ -265,7 +337,20 @@ Designing, building and deploying web and mobile products for students, schools,
 | ImtixaanHub | Live bilingual exam-prep platform at [imtixaanhub.com](https://www.imtixaanhub.com) |
 | BusWhere | Realtime bus-tracking pilot in Hargeisa |
 | 9 Live Deployments | Products running in production, from EdTech to community tools |
-| AI Exam Marking | Automated grading with per-answer student feedback |
+| Saxe — AI Exam Marker | Marks handwritten exams for a whole class, with feedback for every lost mark |
+| Innovation Recognition | ICT Club team recognised for innovation at Pharo Sheikh Secondary School |
+| Robotics & Gesture Control | Robot controlled by hand- and eye-gesture input, built at the ICT Club |
+
+</div>
+
+---
+
+## Education
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Secondary%20Education-Pharo%20Sheikh%20Secondary%20School-4c1d95?style=for-the-badge&logo=bookstack&logoColor=white"/>
+<img src="https://img.shields.io/badge/Software%20Engineering-Self--Directed%20%C2%B7%20Ongoing-6d28d9?style=for-the-badge&logo=codecademy&logoColor=white"/>
 
 </div>
 
@@ -342,6 +427,8 @@ open_to:
 
 <div align="center">
 
+<a href="mailto:mohwelijama@gmail.com"><img src="https://img.shields.io/badge/Gmail-6d28d9?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/moh-weli-jama-1b174433b/"><img src="https://img.shields.io/badge/LinkedIn-4f46e5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/Mohamed-45-kd"><img src="https://img.shields.io/badge/GitHub-1e1b4b?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://myportofolia-dcsu.vercel.app"><img src="https://img.shields.io/badge/Portfolio-7c3aed?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
@@ -351,7 +438,7 @@ open_to:
 
 <div align="center">
 
-*Building software that solves real problems for real people.*
+*One system at a time — a school, a bookshop, a bus route — until nothing runs on paper.*
 
 <img src="assets/footer.svg" width="100%"/>
 
